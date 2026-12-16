@@ -135,3 +135,11 @@ Developed as a Data Analytics portfolio project.
 
 ---
 **Financial Report Analyst | Python | SQL | Streamlit | MySQL**
+
+## 📸 Project Screenshots
+
+### Dashboard
+![Dashboard](assets/dashboard.png)
+
+### Financial Analysis
+![Financial Analysis](assets/financial_analysis.png)
