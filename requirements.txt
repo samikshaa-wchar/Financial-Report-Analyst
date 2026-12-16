@@ -1,0 +1,10 @@
+pandas
+numpy
+streamlit
+plotly
+pdfplumber
+sqlalchemy
+pymysql
+mysql-connector-python
+python-dotenv
+reportlab
