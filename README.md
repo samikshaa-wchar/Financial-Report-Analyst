@@ -44,15 +44,17 @@ Financial-Report-Analyst/
 ├── requirements.txt
 ├── README.md
 ├── .gitignore
-├── .env
+├── test_mysql.py
 │
-├── utils/
-│   ├── __init__.py
-│   ├── database.py
-│   ├── pdf_extractor.py
-│   └── financial_analysis.py
+├── assets/
+│   ├── dashboard.png
+│   └── financial_analysis.png
 │
-└── test_mysql.py
+└── utils/
+    ├── __init__.py
+    ├── database.py
+    ├── pdf_extractor.py
+    └── financial_analysis.py
 ```
 
 ## Installation and Setup
@@ -60,7 +62,7 @@ Financial-Report-Analyst/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/samikshaa-wchar/Financial-Report-Analyst.git
 ```
 
 ### 2. Navigate to Project Folder
@@ -134,12 +136,15 @@ The application will open in your browser.
 Developed as a Data Analytics portfolio project.
 
 ---
+
 **Financial Report Analyst | Python | SQL | Streamlit | MySQL**
 
 ## 📸 Project Screenshots
 
-### Dashboard
-![Dashboard](assets/dashboard.png)
+### Financial Dashboard
+
+![Financial Dashboard](assets/dashboard.png)
 
 ### Financial Analysis
+
 ![Financial Analysis](assets/financial_analysis.png)
