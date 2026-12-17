@@ -142,9 +142,7 @@ Developed as a Data Analytics portfolio project.
 ## 📸 Project Screenshots
 
 ### Financial Dashboard
-
-![Financial Dashboard](assets/dashboard.png)
+![Financial Dashboard](./assets/dashboard.png)
 
 ### Financial Analysis
-
-![Financial Analysis](assets/financial_analysis.png)
+![Financial Analysis](./assets/financial_analysis.png)
